@@ -1,0 +1,25 @@
+{
+  "name": "onlylovers",
+  "version": "1.0.0",
+  "description": "",
+  "main": "init.js",
+  "scripts": {
+    "start": "pm2-runtime start init.js",
+    "origin": "node init.js",
+    "dev": "nodemon init.js",
+    "begin": ""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "appwrite": "13.0.0",
+    "dotenv": "^16.4.5",
+    "node-emoji": "^2.2.0",
+    "pm2": "^5.3.1",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.12"
+  }
+}
